@@ -1,0 +1,6 @@
+{
+  "parent": "diyojen:item/katara_matarasi",
+  "textures": {
+    "layer0": "diyojen:item/katara_matarasi_bos"
+  }
+}
