@@ -1,0 +1,10 @@
+# Kataranın Su Matarası
+# Matara kaç su şişesi taşıyabilir
+kapasite: 12
+
+# /matara göster ile açılan bel görünümü (oyunda /matara ayar ile değiştirilebilir)
+bel:
+  dikey: 0.0     # yukarı (+) / aşağı (-) kaydırma, blok
+  olcek: 1.0     # boyut çarpanı
+  cevir: false   # matara ters duruyorsa true yapın
+  yumusatma: 1   # dönüş yumuşatma (tick, 0-3): 0 = gecikmesiz ama kademeli, 1 = önerilen

@@ -1,0 +1,16 @@
+name: KataraMatarasi
+version: 1.1.0
+main: tr.diyojen.matara.KataraMatarasiPlugin
+api-version: '1.21'
+depend: [ProjectKorra]
+softdepend: [ProtocolLib, packetevents]
+description: Kataranın Su Matarası - su bükücüler için 12 şişelik matara.
+authors: [Diyojen]
+commands:
+  matara:
+    description: Kataranın Su Matarası
+    usage: /matara göster | gizle
+permissions:
+  diyojen.matara.admin:
+    description: /matara ver ve /matara ayar komutları
+    default: op
